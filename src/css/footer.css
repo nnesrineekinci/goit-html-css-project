@@ -2,14 +2,26 @@
   margin-top: 80px;
   padding: 40px 0 20px;
 
+  background-color: var(--color-primary);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 120px 100px;
+
   border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .footer-grid {
   display: grid;
-  gap: 40px;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 20px;
 
   margin-bottom: 60px;
+}
+
+.footer-brand,
+.footer-form {
+  grid-column: 1 / -1;
 }
 
 .footer-logo {
@@ -87,7 +99,8 @@
 
 .footer-bottom {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
   gap: 20px;
 
   padding-top: 20px;
@@ -115,13 +128,13 @@
 
   .footer-grid {
     grid-template-columns: 2fr 1fr 1fr 2fr;
+    align-items: start;
     gap: 30px;
   }
 
-  .footer-bottom {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: flex-end;
+  .footer-brand,
+  .footer-form {
+    grid-column: auto;
   }
 }
 
@@ -134,21 +147,4 @@
   .footer-grid {
     gap: 50px;
   }
-}
-.footer {
-  background-color: var(--color-primary);
-
-  background-image:
-    linear-gradient(
-      to right,
-      rgba(255, 255, 255, 0.05) 1px,
-      transparent 1px
-    ),
-    linear-gradient(
-      to bottom,
-      rgba(255, 255, 255, 0.05) 1px,
-      transparent 1px
-    );
-
-  background-size: 120px 100px;
 }

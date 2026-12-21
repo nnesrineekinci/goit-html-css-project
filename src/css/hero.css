@@ -39,7 +39,8 @@
 .hero-students {
   display: flex;
   align-items: center;
-  gap: 40px;
+  flex-wrap: wrap;
+  gap: 20px 40px;
 
   margin-top: 40px;
 }
@@ -76,6 +77,47 @@
 
 .hero-arrow {
   font-size: 20px;
+}
+
+.hero-rating {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-star-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  background-color: var(--color-accent);
+  border-radius: 50%;
+}
+
+.hero-star {
+  fill: none;
+  stroke: var(--color-black);
+  stroke-width: 1.5;
+}
+
+.hero-rating-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  font-size: 12px;
+  line-height: 1.33;
+}
+
+.hero-rating-label {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.hero-rating-count {
+  font-size: 14px;
 }
 
 .hero-image-wrap {
